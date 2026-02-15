@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>All Products - Aashish Store</title>
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="Product.css">
+</head>
+
+<body>
+
+    <h1 style="text-align:center; margin:20px 0;">All Products</h1>
+
+    <div class="product-row" id="all-products"></div>
+
+    <!-- JS FILES -->
+    <script src="products-data.js"></script>
+    <script src="Cartsection/Cart.js"></script>
+
+    <script>
+        const container = document.getElementById("all-products");
+
+        const combinedProducts = [
+            ...flashSaleProducts,
+            featuredProduct,
+            ...justForYouProducts,
+            ...newArrivals,
+            ...mustTryProducts
+        ];
+
+        combinedProducts.forEach(product => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+                    <p class="product-name">${product.name}</p>
+                    <p class="product-price">Rs. ${product.price}</p>
+                    <button class="add-cart-btn"
+                        data-name="${product.name}"
+                        data-price="${product.price}"
+                        data-image="${product.image}">
+                        Add to cart
+                    </button>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+
+</html>

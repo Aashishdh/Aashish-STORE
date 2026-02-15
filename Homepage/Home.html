@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aashish Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="Footer.css">
+    <link rel="stylesheet" href="./Banner/Banner.css">
+    <link rel="stylesheet" href="Product.css">
+    <link rel="stylesheet" href="arrival.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <div class="contact-info">
+                <span><img src="./icons/Phone.png"> 986909700</span>
+                <span><img src="./icons/map icon.png"> Lalitpur, Nepal</span>
+                <span><img src="./icons/email.png"> ashishdhungana2062@gmail.com</span>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><img src="./icons/viber.png"></a>
+                <a href="#"><img src="./icons/facebook.png"></a>
+                <a href="#"><img src="./icons/linkedin.png"></a>
+                <a href="#"><img src="./icons/insta.png"></a>
+            </div>
+        </div>
+
+        <!-- MIDDLE BAR -->
+        <div class="middle-bar">
+            <div class="logo">
+                <img src="./icons/My_logo.png" alt="Aashish Store">
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search...">
+                <button id="search-btn">
+                    <img src="./icons/Search.png">
+                </button>
+
+            </div>
+
+            <div class="user-actions">
+                <div class="login-btn">
+                    <img src="./icons/Profile.png">
+                    <span>Login</span>
+                </div>
+
+                <div class="cartbtn" onclick="goToCart()">
+                    <img src="./icons/cart.png">
+                    (<span id="cart-count">0</span>)
+                </div>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#flashsale">Home</a></li>
+
+                <li class="dropdown" id="product-dropdown">
+                    <a href="#" id="product-btn">
+                        Our Products
+                    </a>
+
+                <ul class="dropdown-content">
+                    <li><a href="./Category/men.html">Men</a></li>
+                    <li><a href="./Category/women.html">Women</a></li>
+                    <li><a href="./Category/kid.html">Kids</a></li>
+                </ul>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Banner Carousel -->
+    <section class="banner-slider">
+    
+        <div class="slider-wrapper">
+    
+            <div class="slide active">
+                <img src="../banner/Banner for kids.png" alt="Banner 1">
+            </div>
+    
+            <div class="slide">
+                <img src="../banner/Banner for women.png" alt="Banner 2">
+            </div>
+    
+            <div class="slide">
+                <img src="../banner/Banner for men.png" alt="Banner 3">
+            </div>
+    
+        </div>
+    
+        <!-- Dots -->
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    
+    </section>
+
+    <!-- Cart -->
+    <!-- Flash Sale Section -->
+    <section class="product-section" id="flashsale">
+    
+        <div class="section-header">
+            <div>
+                <h2>Flash Sale</h2>
+                <p>On Sale now</p>
+            </div>
+    <a href="all-product.html">
+        <button class="shop-all-btn">
+            Shop all Products
+        </button>
+    </a>
+        </div>
+    
+        <div class="product-row" id="flash-sale"></div>
+    
+    </section>
+    
+    
+    <!-- Just For You Section -->
+    <section class="product-section">
+    
+        <h2 class="section-title">Just For You</h2>
+    
+        <div class="just-for-you">
+    
+            <div class="featured-product" id="featured-product"></div>
+    
+            <div class="product-grid" id="just-for-you"></div>
+    
+        </div>
+    
+    </section>
+    
+    <section class="arrivals-wrapper">
+    
+        <!-- New Arrivals -->
+        <div class="arrivals-left">
+            <div class="section-head">
+                <h2>New Arrivals</h2>
+                <button class="view-btn">View All</button>
+            </div>
+    
+            <div class="arrivals-grid" id="new-arrivals"></div>
+        </div>
+    
+        <!-- Must Try -->
+        <div class="arrivals-right">
+            <div class="section-head">
+                <h2>Must Try</h2>
+                <button class="view-btn">View All</button>
+            </div>
+    
+            <div class="must-try-grid" id="must-try"></div>
+        </div>
+    
+    </section>
+      
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="./icons/My_logo.png" alt="Aashish Store">
+            </div>
+    
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>ABOUT</h3>
+                    <ul>
+                        <li><img src="./icons/about_3697.png" alt="About us"> <a href="./Footer/about.html">About us</a></li>
+                        <li><img src="./icons/plane.png" alt="Our Mission"><a href="./Footer/mission.html">Our Mission</a></li>
+                        <li><img src="./icons/message_chat.png" alt="Testimonials"> <a href="./Footer/testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <h3>SERVICES</h3>
+                    <ul>
+                        <li><img src="./icons/truck.png" alt="Free Delivery"> Free Delivery</li>
+                        <li><img src="./icons/reboot_arrow_3726.png" alt="Replacement">Replacement</li>
+                        <li><img src="./icons/available.png" alt="24/7 Available"> 24/7 Available</li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <h3>SUPPORT</h3>
+                    <ul>
+                        <li><img src="./icons/handshake_13359.png" alt="Help Center"><a href="./Footer/helpcenter.html">Help Center</a></li>
+                        <li><img src="./icons/envelop.png" alt="Contact us"><a href="./Footer/contact.html"> Contact us</li></a>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <h3>FOLLOW US</h3>
+                    <div class="footer-socials">
+                        <a href="#"><img src="./icons/viber.png" alt="Viber"></a>
+                        <a href="#"><img src="./icons/facebook.png" alt="Facebook"></a>
+                        <a href="#"><img src="./icons/linkedin.png" alt="LinkedIn"></a>
+                        <a href="#"><img src="./icons/insta.png" alt="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="footer-subscribe">
+                <h2>Subscribe to our products</h2>
+                <div class="subscribe-box">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </div>
+            </div>
+    
+            <div class="footer-bottom">
+                <p>&copy; 2026, Aashish STORE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<!-- LOGIN MODAL CONTAINER -->
+<div id="authContainer"></div>
+
+<script>
+    fetch("login.html")
+        .then(res => res.text())
+        .then(html => {
+            document.getElementById("authContainer").innerHTML = html;
+
+            // Load login.js AFTER modal loads
+            const script = document.createElement("script");
+            script.src = "login.js";
+            document.body.appendChild(script);
+        })
+        .catch(error => console.error("Login load error:", error));
+</script>
+
+
+
+
+
+    <!-- JS -->
+    <script src="products-data.js"></script>
+    <script src="Product-render.js"></script>
+    <script src="Home.js"></script>
+    <script src="./Banner/Banner.js"></script>
+   
+    <!-- GO TO CART FUNCTION -->
+    <script>
+        function goToCart() {
+            window.location.href = "./Cartsection/Cart.html";
+        }
+    </script>
+    
+    <!-- CART JS -->
+    <script src="./Cartsection/Cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Women Collection</title>
+    <link rel="stylesheet" href="category.css">
+</head>
+
+<body>
+
+    <h2 class="page-header">Women Collection</h2>
+
+    <div class="products-wrapper" id="womenContainer"></div>
+
+    <script src="category.js"></script>
+
+    <script>
+      const womenProducts = [
+            { image: "../women/Bossini ladies denim jacket.avif", name: "Bossini ladies denim jacket", price: 2800 },
+            { image: "../women/Heel boots.avif", name: "Heel boots", price: 2680 },
+            { image: "../women/Hoodie jacket for girls.avif", name: "Hoodie jacket for girls", price: 2280 },
+            { image: "../women/OGIY ankle shoes for girls.avif", name: "OGIY ankle shoes for girls", price: 1900 },
+            { image: "../women/pink hoodie for women.avif", name: "Pink hoodie for women", price: 1600 },
+            { image: "../women/Wool boot for women.avif", name: "Wool boot for women", price: 1700 },
+            { image: "../women/Women solid color fleece coat.avif", name: "Women solid color fleece coat", price: 2100 },
+            { image: "../women/Doro ladies primaloft jacket.avif", name: "Doro ladies jacket", price: 2100 },
+            { image: "../women/ladies winter joggers pant.avif", name: "Ladies winter joggers pant", price: 1560 },
+            { image: "../women/Waist belt pants.avif", name: "Waist belt pants", price: 1300 }
+        ];
+
+
+        renderProducts(womenProducts, "womenContainer");
+    </script>
+    <script src="../Cartsection/Cart.js"></script>
+</body>
+
+</html>

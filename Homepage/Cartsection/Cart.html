@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="Cart.css">
+</head>
+
+<body>
+
+    <h1>Your Shopping Cart</h1>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: Rs. <span id="total">0</span></h3>
+
+    <label>Shipping:</label>
+    <select id="shipping">
+        <option value="0">Inside Valley (Free)</option>
+        <option value="200">Outside Valley (Rs.200)</option>
+    </select>
+
+    <p>Shipping Cost: Rs. <span id="shipping-cost">0</span></p>
+    <h2>Grand Total: Rs. <span id="grand-total">0</span></h2>
+
+    <label>Payment:</label>
+    <select id="payment">
+        <option value="">Select Payment</option>
+        <option value="eSewa">eSewa</option>
+        <option value="Khalti">Khalti</option>
+        <option value="Cash on Delivery">Cash on Delivery</option>
+    </select>
+
+    <p id="payment-display"></p>
+
+    <button id="buy-btn">Buy Now</button>
+
+    <div id="success-popup" style="display:none; background:green; color:white; padding:10px;">
+        Order Successful ✅
+    </div>
+
+    <!-- LOAD CART JS (IMPORTANT) -->
+    <script src="Cart.js"></script>
+
+</body>
+
+</html>

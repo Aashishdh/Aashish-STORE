@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Kids Collection</title>
+    <link rel="stylesheet" href="category.css">
+</head>
+
+<body>
+
+    <h2 class="page-header">Kids Collection</h2>
+
+    <div class="products-wrapper" id="kidsContainer"></div>
+
+    <script src="category.js"></script>
+
+    <script>
+      const kidsProducts = [
+            { image: "../kid/jacket for boy.avif", name: "Jacket for boy", price: 1900 },
+            { image: "../kid/baby hoodie.avif", name: "Baby hoodie", price: 1200 },
+            { image: "../kid/Box pant for kids.avif", name: "Box pant for kids", price: 1100 },
+            { image: "../kid/black pants for kids.avif", name: "Black pants for kids", price: 1900 },
+            { image: "../kid/chilwell boys high ankle sneakers.avif", name: "High ankle sneakers", price: 1800 },
+            { image: "../kid/half pants for kids.avif", name: "Half pants for kids", price: 950 },
+            { image: "../kid/joggers pant for kids.avif", name: "Joggers pant for kids", price: 1070 },
+            { image: "../kid/single layer baby jacket.avif", name: "Baby jacket", price: 1450 },
+            { image: "../kid/Yellow color down jacket for baby for winter.avif", name: "Jacket for baby for winter", price: 1570 },
+            { image: "../kid/jacket for kids.avif", name: "Jacket for kids", price: 1650 }
+        ];
+
+
+        renderProducts(kidsProducts, "kidsContainer");
+    </script>
+    <script src="../Cartsection/Cart.js"></script>
+</body>
+
+</html>
